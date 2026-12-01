@@ -1,4 +1,4 @@
-
+//No es muy adecuado incluir dos componentes en un mismo fichero
 export const AdiosMundo = () => (
     <div>
         <h3>Adiós</h3>
