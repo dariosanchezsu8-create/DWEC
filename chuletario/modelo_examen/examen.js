@@ -48,7 +48,6 @@ class ItemDestacado {
   get codigo() {
     return this.#codigo;
   }
-
   set codigo(nuevoCodigo) {
     this.#codigo = nuevoCodigo;
   }

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EnergiaEx - DWEC</title>
+</head>
+<body>
+  <h1>Red eléctrica</h1>
+
+  <label for="pais">País:</label>
+  <input type="text" id="pais">
+
+  <label for="gen">Generación (TWh):</label>
+  <input type="text" id="gen">
+
+  <label for="emisiones">Emisiones (MTCO2e):</label>
+  <input type="text" id="emisiones">
+
+  <button type="button" id="btnAdd">Añadir</button>
+  <button type="button" id="btnEdit">Modificar</button>
+  <button type="button" id="btnClc">Calcular</button>
+
+  <p id="mensajes"></p>
+
+  <button type="button" id="btnAltaIntensidad">Mostrar países de alta intensidad</button>
+  <div id="tablaAltoIntensidad"></div>
+
+  <script src="examen.js"></script>
+</body>
+</html>

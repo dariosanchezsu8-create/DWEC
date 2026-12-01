@@ -160,7 +160,7 @@ function añadirPanel() {
   const rendimiento = calcularRendimiento(datos.energia, datos.potencia);
   sincronizarAltoRendimiento(datos.codigo, rendimiento);
 
-  escribirMensaje(`Panel "${datos.codigo}" añadido correctamente.`);
+  escribirMensaje(`País "${datos.codigo}" añadido correctamente.`);
 }
 
 // Botón Modificar
@@ -186,7 +186,7 @@ function modificarPanel() {
 
 // Botón Calcular (no añade ni modifica, ni exige código)
 function calcular() {
-  const datos = obtenerDatosValidados(false);
+  const datos = (false);
   if (!datos) return;
 
   const rendimiento = calcularRendimiento(datos.energia, datos.potencia);
