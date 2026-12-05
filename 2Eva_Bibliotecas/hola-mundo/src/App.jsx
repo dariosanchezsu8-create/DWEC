@@ -59,6 +59,8 @@ console.log("cambiarEstado> ", estado);
         <li key={i} style={{color:colores[n]}}>{n}</li>))}
 
   </ul>
+  <h1>Get started</h1>
+  <p title="Soy gilipollas">CARA DE GOLFOS</p>
     </>
   );
 }
